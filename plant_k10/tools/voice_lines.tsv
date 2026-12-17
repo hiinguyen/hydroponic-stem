@@ -1,0 +1,18 @@
+# What the plant says for each Situation (see plant_logic.h).
+# Format: <Situation enum name><TAB><Vietnamese line>. Regenerate with gen_voice.py.
+SIT_NODE_OFFLINE	Ơ, tôi mất kết nối với bộ cảm biến rồi. Bạn kiểm tra dây giúp tôi nhé.
+SIT_WATERING	A, mát quá! Cảm ơn bạn đã tưới cho tôi.
+SIT_SOIL_FAULT	Hình như cảm biến đất của tôi bị lỏng. Bạn kiểm tra giúp tôi nhé.
+SIT_THIRSTY_TANK_EMPTY	Tôi khát lắm rồi, mà bể lại hết nước. Đổ thêm nước giúp tôi với!
+SIT_TANK_EMPTY	Bể nước hết rồi. Bạn đổ thêm nước giúp tôi nhé.
+SIT_THIRSTY_RAINING	Đất hơi khô, nhưng trời đang mưa. Tôi chờ mưa uống nước nhé.
+SIT_WATER_LIMIT	Tưới mấy lần rồi mà đất vẫn khô. Bạn xem giúp tôi có chuyện gì nhé.
+SIT_THIRSTY	Tôi đang khát nước quá. Tưới cho tôi với!
+SIT_DIRTY_WATER	Nước này bẩn quá, đừng tưới cho tôi nhé. Bạn thay nước giúp tôi.
+SIT_PH_BAD	Nước này không hợp để tưới cho tôi đâu. Độ pH chưa phù hợp.
+SIT_SOGGY	Đất ướt quá rồi, rễ tôi sắp ngộp nước đấy.
+SIT_DARK	Tối quá. Cho tôi ra chỗ có ánh sáng với.
+SIT_HARSH_LIGHT	Nắng gắt quá, tôi sắp cháy lá rồi. Che bớt cho tôi nhé.
+SIT_HOT	Nóng quá! Cho tôi vào chỗ mát với.
+SIT_COLD	Lạnh quá, tôi run hết cả lá rồi.
+SIT_HAPPY	Tôi đang rất khỏe. Cảm ơn bạn đã chăm sóc tôi!

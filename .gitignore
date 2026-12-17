@@ -1,0 +1,14 @@
+# Local secrets
+plant_k10/config.h
+key.txt
+
+# Generated TTS cache
+plant_k10/tools/.voice_cache/
+
+# Build / editor artifacts
+build/
+*.o
+*.bin
+*.elf
+__pycache__/
+.vscode/
